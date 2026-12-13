@@ -1,0 +1,24 @@
+---
+layout: page
+title: "Blog"
+description: "Notas sobre desarrollo, decisiones técnicas, proyectos y aprendizajes."
+permalink: /blog/
+---
+
+{%- if site.posts.size > 0 -%}
+<ul class="post-list">
+  {%- for post in site.posts -%}
+  <li class="post-list-item">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    {%- if post.description -%}
+    <p>{{ post.description }}</p>
+    {%- elsif post.excerpt -%}
+    <p>{{ post.excerpt | strip_html | truncate: 180 }}</p>
+    {%- endif -%}
+  </li>
+  {%- endfor -%}
+</ul>
+{%- else -%}
+<p class="empty-state">Todavía no hay artículos publicados. Vuelve pronto.</p>
+{%- endif -%}

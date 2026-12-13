@@ -1,0 +1,34 @@
+<header class="site-header">
+  <div class="wrapper header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">
+      <span class="site-title-mark" aria-hidden="true">S</span>
+      <span>{{ site.title }}</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-icon" aria-hidden="true"></span>
+      <span class="sr-only">Abrir menú</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+      <ul>
+        {%- for item in site.data.navigation -%}
+          {%- assign is_active = false -%}
+          {%- if page.url == item.url -%}
+            {%- assign is_active = true -%}
+          {%- endif -%}
+          {%- if item.url != '/' and page.url contains item.url -%}
+            {%- assign is_active = true -%}
+          {%- endif -%}
+          <li>
+            <a href="{{ item.url | relative_url }}"
+               {% if item.external %}target="_blank" rel="noopener"{% endif %}
+               {% if is_active %}aria-current="page"{% endif %}>
+              {{ item.title }}
+            </a>
+          </li>
+        {%- endfor -%}
+      </ul>
+    </nav>
+  </div>
+</header>

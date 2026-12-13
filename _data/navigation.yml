@@ -1,0 +1,16 @@
+# Navegación principal del sitio.
+# Se renderiza en _includes/header.html.
+- title: "Inicio"
+  url: "/"
+
+- title: "Proyectos"
+  url: "/projects/"
+
+- title: "Blog"
+  url: "/blog/"
+
+- title: "Documentación"
+  url: "/docs/"
+
+- title: "Acerca de"
+  url: "/about/"

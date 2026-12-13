@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="wrapper footer-inner">
+    <div class="footer-brand">
+      <p class="footer-title">{{ site.title }}</p>
+      <p class="footer-text">{{ site.tagline }}</p>
+    </div>
+
+    <ul class="footer-links">
+      <li><a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="{{ '/projects/' | relative_url }}">Proyectos</a></li>
+      <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+      <li><a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></li>
+    </ul>
+  </div>
+
+  <div class="wrapper footer-bottom">
+    <p>© {{ 'now' | date: "%Y" }} {{ site.author.name }}. Todos los derechos reservados.</p>
+  </div>
+</footer>

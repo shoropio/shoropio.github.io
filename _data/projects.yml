@@ -1,0 +1,82 @@
+# Proyectos mostrados en el sitio.
+# Los usados por index.md y projects/index.html.
+- name: "Control de Visitas"
+  description: >-
+    App Android para registrar entradas y salidas de visitas, proveedores
+    y camiones, con una interfaz construida en Kotlin y Jetpack Compose.
+  url: "https://github.com/shoropio/control-de-visitas"
+  tags: ["Android", "Kotlin", "Compose"]
+  status: "activo"
+  featured: true
+
+- name: "Free TV CR"
+  description: >-
+    Reproductor IPTV de canales de Costa Rica con proxy Node.js, EPG,
+    búsqueda y soporte para manifiestos HLS.
+  url: "https://github.com/shoropio/free-tv-cr"
+  tags: ["Node.js", "HLS", "IPTV"]
+  status: "activo"
+  featured: true
+
+- name: "TorresAgro"
+  description: >-
+    App Android para gestión agrícola en campo: parcelas, actividades,
+    monitoreo, clima, inventario y tareas con enfoque local-first.
+  url: "https://github.com/shoropio/TorresAgro"
+  tags: ["Android", "Local-first", "Agro"]
+  status: "activo"
+  featured: true
+
+- name: "Duplikiller"
+  description: >-
+    Buscador de archivos duplicados para Windows con detección en cuatro
+    etapas, protección del sistema y prioridad al rendimiento.
+  url: "https://github.com/shoropio/duplikiller"
+  tags: [".NET", "WPF", "MVVM"]
+  status: "activo"
+  featured: true
+
+- name: "Servidor MC"
+  description: >-
+    Gestor automatizado de servidores Minecraft Java y Bedrock con soporte
+    one-click, cross-play y detección inteligente de Java.
+  url: "https://github.com/shoropio/servidor-mc"
+  tags: ["Minecraft", "Java", "Automatización"]
+  status: "activo"
+  featured: true
+
+- name: "Shorocraft Launcher"
+  description: >-
+    Launcher de Minecraft para Windows construido con .NET 8, WPF, MVVM,
+    SQLite y CmlLib.
+  url: "https://github.com/shoropio/shorocraft-launcher"
+  tags: [".NET", "WPF", "SQLite"]
+  status: "activo"
+  featured: true
+
+- name: "Repair Pro"
+  description: >-
+    Sistema de gestión para talleres de reparación, offline-first y con
+    sincronización en la nube.
+  url: "https://github.com/shoropio/repair-pro"
+  tags: ["Offline-first", "Gestión", "Cloud"]
+  status: "beta"
+  featured: false
+
+- name: "Ndownloader"
+  description: >-
+    Aplicación de escritorio para Windows que descarga video y audio
+    usando PyQt6, yt-dlp y FFmpeg.
+  url: "https://github.com/shoropio/Ndownloader"
+  tags: ["Python", "PyQt6", "yt-dlp"]
+  status: "activo"
+  featured: false
+
+- name: "Driver Manager"
+  description: >-
+    Aplicación WPF para gestionar, actualizar, respaldar y restaurar los
+    controladores de un equipo Windows.
+  url: "https://github.com/shoropio/driver-manager"
+  tags: [".NET", "WPF", "Windows"]
+  status: "activo"
+  featured: false

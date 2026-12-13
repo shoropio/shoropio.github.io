@@ -1,4 +1,3 @@
-
 # ==========================================================
 # SHOROPIO — GitHub Pages Configuration
 # https://shoropio.github.io/
@@ -19,6 +18,8 @@ lang: "es-CR"
 locale: "es_CR"
 timezone: "America/Costa_Rica"
 
+repository: "shoropio/shoropio.github.io"
+
 # --- Autor ---
 author:
   name: "Shoropio"
@@ -27,7 +28,7 @@ author:
 # --- Configuración de Jekyll ---
 markdown: kramdown
 highlighter: rouge
-permalink: /blog/:categories/:title/
+permalink: /blog/:title/
 
 encoding: "utf-8"
 strict_front_matter: true
@@ -38,35 +39,60 @@ kramdown:
   syntax_highlighter: rouge
 
 # --- Tema ---
-# Cambiar si utilizas otro tema compatible.
-theme: minima
+# El sitio es autocontenido: layouts en _layouts/, includes en _includes/
+# y estilos en assets/css/style.scss.
 
 # --- Plugins compatibles con GitHub Pages ---
+# jekyll-sitemap no se usa: el sitemap se genera con sitemap.xml.
 plugins:
   - jekyll-seo-tag
-  - jekyll-sitemap
   - jekyll-feed
   - jekyll-github-metadata
 
 # --- SEO ---
-twitter:
-  card: summary_large_image
-
 social:
   name: "Shoropio"
   links:
-    - "https://github.com/Shoropio"
+    - "https://github.com/shoropio"
 
 # --- Redes sociales ---
-github_username: Shoropio
+github_username: shoropio
 
 # --- Blog ---
 show_excerpts: true
 excerpt_separator: "<!--more-->"
 
-# --- Paginación ---
-paginate: 10
-paginate_path: "/blog/page:num/"
+# --- Feed RSS ---
+feed:
+  path: feed.xml
+
+# --- Valores por defecto ---
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+      image: "/assets/images/og-image.png"
+  - scope:
+      path: "_posts"
+    values:
+      layout: "post"
+  - scope:
+      path: "_pages"
+    values:
+      layout: "page"
+  - scope:
+      path: "projects"
+    values:
+      layout: "page"
+  - scope:
+      path: "docs"
+    values:
+      layout: "page"
+
+# --- Archivos que deben incluirse ---
+include:
+  - _pages
 
 # --- Exclusiones ---
 exclude:
@@ -83,24 +109,10 @@ exclude:
   - .vscode
   - .idea
   - .DS_Store
-
-# --- Archivos que deben incluirse ---
-include:
-  - _pages
+  - .jekyll-cache
+  - _site
 
 # --- Configuración de compilación ---
 safe: true
 incremental: false
 lsi: false
-
-# --- Feed RSS ---
-feed:
-  path: feed.xml
-
-# --- Sitemap ---
-defaults:
-  - scope:
-      path: ""
-    values:
-      image: /assets/images/og-image.png
-      layout: default

@@ -1,0 +1,56 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrapper hero-inner">
+    <p class="eyebrow">{{ site.tagline }}</p>
+    <h1 class="hero-title">{{ site.title }}</h1>
+    <p class="hero-lead">{{ site.description | strip_newlines }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/projects/' | relative_url }}">Ver proyectos</a>
+      <a class="btn btn-ghost" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">
+        GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrapper">
+    <div class="section-head">
+      <h2>Proyectos destacados</h2>
+      <a class="section-link" href="{{ '/projects/' | relative_url }}">Todos los proyectos →</a>
+    </div>
+
+    <div class="project-grid">
+      {%- assign featured = site.data.projects | where: "featured", true -%}
+      {%- for project in featured limit: 6 -%}
+        {%- include project-card.html project=project -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{%- assign latest = site.posts | slice: 0, 3 -%}
+{%- if latest.size > 0 -%}
+<section class="section section-alt">
+  <div class="wrapper">
+    <div class="section-head">
+      <h2>Últimos artículos</h2>
+      <a class="section-link" href="{{ '/blog/' | relative_url }}">Ir al blog →</a>
+    </div>
+
+    <ul class="post-list">
+      {%- for post in latest -%}
+      <li class="post-list-item">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 160 }}</p>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+
+{{ content }}
