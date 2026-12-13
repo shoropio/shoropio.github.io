@@ -1,0 +1,106 @@
+
+# ==========================================================
+# SHOROPIO — GitHub Pages Configuration
+# https://shoropio.github.io/
+# ==========================================================
+
+# --- Información general ---
+title: "Shoropio"
+name: "Shoropio"
+description: >-
+  Shoropio — Tecnología, desarrollo de software,
+  proyectos, herramientas y soluciones digitales.
+tagline: "Technology · Software · Innovation"
+
+url: "https://shoropio.github.io"
+baseurl: ""
+
+lang: "es-CR"
+locale: "es_CR"
+timezone: "America/Costa_Rica"
+
+# --- Autor ---
+author:
+  name: "Shoropio"
+  url: "https://shoropio.github.io"
+
+# --- Configuración de Jekyll ---
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:categories/:title/
+
+encoding: "utf-8"
+strict_front_matter: true
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+# --- Tema ---
+# Cambiar si utilizas otro tema compatible.
+theme: minima
+
+# --- Plugins compatibles con GitHub Pages ---
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-github-metadata
+
+# --- SEO ---
+twitter:
+  card: summary_large_image
+
+social:
+  name: "Shoropio"
+  links:
+    - "https://github.com/Shoropio"
+
+# --- Redes sociales ---
+github_username: Shoropio
+
+# --- Blog ---
+show_excerpts: true
+excerpt_separator: "<!--more-->"
+
+# --- Paginación ---
+paginate: 10
+paginate_path: "/blog/page:num/"
+
+# --- Exclusiones ---
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - package.json
+  - package-lock.json
+  - .gitignore
+  - .github
+  - .vscode
+  - .idea
+  - .DS_Store
+
+# --- Archivos que deben incluirse ---
+include:
+  - _pages
+
+# --- Configuración de compilación ---
+safe: true
+incremental: false
+lsi: false
+
+# --- Feed RSS ---
+feed:
+  path: feed.xml
+
+# --- Sitemap ---
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-image.png
+      layout: default
